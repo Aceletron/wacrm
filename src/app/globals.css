@@ -161,16 +161,16 @@ html[data-mode="light"] {
 
 :root,
 html[data-theme="violet"] {
-  --primary: oklch(0.526 0.247 293);
+  --primary: #006494;
   --primary-foreground: oklch(0.985 0 0);
-  --primary-hover: oklch(0.6 0.22 293);
-  --primary-soft: oklch(0.526 0.247 293 / 0.12);
-  --primary-soft-2: oklch(0.526 0.247 293 / 0.2);
-  --ring: oklch(0.526 0.247 293);
-  --chart-1: oklch(0.526 0.247 293);
-  --sidebar-primary: oklch(0.526 0.247 293);
+  --primary-hover: #1B98E0;
+  --primary-soft: rgba(27, 152, 224, 0.14);
+  --primary-soft-2: rgba(27, 152, 224, 0.24);
+  --ring: #006494;
+  --chart-1: #006494;
+  --sidebar-primary: #006494;
   --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-ring: oklch(0.526 0.247 293);
+  --sidebar-ring: #006494;
 }
 
 html[data-theme="emerald"] {
