@@ -26,7 +26,7 @@ function resolveEndpoint(apiKey: string): { url: string; label: string; isOpenAi
   if (apiKey.startsWith('gsk_')) {
     return { url: 'https://api.groq.com/openai/v1/chat/completions', label: 'Groq', isOpenAi: false }
   }
-  if (apiKey.startsWith('AIza')) {
+  if (apiKey.startsWith('AIza') || apiKey.startsWith('AQ.')) {
     return { url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', label: 'Gemini', isOpenAi: false }
   }
   if (apiKey.startsWith('sk-or-')) {
