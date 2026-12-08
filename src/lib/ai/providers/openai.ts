@@ -118,6 +118,12 @@ export async function generateOpenAi(args: ProviderArgs): Promise<ProviderResult
       model: process.env.AI_FALLBACK_2_MODEL,
     })
   }
+  if (process.env.AI_FALLBACK_3_KEY && process.env.AI_FALLBACK_3_MODEL) {
+    candidates.push({
+      apiKey: process.env.AI_FALLBACK_3_KEY,
+      model: process.env.AI_FALLBACK_3_MODEL,
+    })
+  }
 
   let lastError: unknown
   for (let i = 0; i < candidates.length; i++) {
